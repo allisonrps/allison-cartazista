@@ -329,29 +329,41 @@
       white-space: nowrap;
     }
 
-    /* Coluna Direita: Logo Grande, Transparente, Sem Fundo Preto */
+    /* Coluna Direita: Logo Original com Contorno Preto e Fundo Branco */
     .front-right-mascot-col {
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       position: relative;
-      padding: 0.8rem 1rem 0.8rem 0;
+      padding: 0.6rem 0.8rem 0.6rem 0;
       background: #FFFFFF;
     }
 
-    /* Imagem do mascote totalmente recortada no fundo branco */
-    .mascot-large-img {
-      width: 195px;
-      height: 220px;
-      object-fit: contain;
-      z-index: 2;
-      filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.18));
-      transition: transform 0.2s ease;
+    /* Moldura com contorno preto grosso e sombra cartonizada para a logo original */
+    .mascot-frame-original {
+      width: 190px;
+      height: 205px;
+      background: #FFFFFF;
+      border: var(--border-thick);
+      border-radius: 18px;
+      box-shadow: 4px 4px 0px var(--black-ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .mascot-frame-original img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .mascot-star-ribbon {
-      margin-top: -8px;
+      margin-top: -12px;
       background: var(--yellow-main);
       border: 2px solid var(--black-ink);
       border-radius: 999px;
@@ -636,9 +648,11 @@
             </div>
           </div>
 
-          <!-- COLUNA DIREITA: LOGO GRANDE TRANSPARENTE NO FUNDO BRANCO -->
+          <!-- COLUNA DIREITA: LOGO ORIGINAL COM CONTORNO PRETO NO FUNDO BRANCO -->
           <div class="front-right-mascot-col">
-            <img src="assets/images/logo-transparente.png" alt="Mascote Allison Cartazista" class="mascot-large-img">
+            <div class="mascot-frame-original">
+              <img src="assets/images/logo-allison-cartazista.png" alt="Mascote Allison Cartazista">
+            </div>
             <span class="mascot-star-ribbon">⭐ Desde 2008</span>
           </div>
 
