@@ -390,6 +390,8 @@ header {
 
 .hero-content {
   position: relative;
+  min-width: 0;
+  width: 100%;
 }
 
 .hero-tag-row {
@@ -463,10 +465,21 @@ header {
 }
 
 .hero-actions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
+  width: 100%;
   margin-bottom: 2.2rem;
+}
+
+.hero-actions .cartoon-btn {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+  white-space: nowrap;
+  padding: 0.9rem 1.15rem;
+  font-size: 1.15rem;
 }
 
 .hero-features {
@@ -1949,11 +1962,26 @@ footer {
   .hero-services-showcase {
     grid-template-columns: 1fr;
     gap: 0.65rem;
+    margin-bottom: 1.15rem;
+    width: 100%;
   }
   .hero-service-badge {
     padding: 0.75rem 1rem;
+    width: 100%;
   }
   .hero-service-badge .badge-text strong {
     font-size: 1.2rem;
+  }
+  .hero-actions {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    width: 100%;
+    margin-bottom: 1.5rem;
+  }
+  .hero-actions .cartoon-btn {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    font-size: 1.15rem;
+    min-height: 54px;
   }
 }
